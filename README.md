@@ -178,9 +178,3 @@ curl -s -X POST http://localhost:3000/api/users \
 #   http://localhost:3000/        (edit examples/public/* and watch it auto-reload)
 #   http://localhost:3000/_loom   (watch requests stream in live)
 ```
-
----
-
-## License
-
-MIT
