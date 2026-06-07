@@ -1,0 +1,29 @@
+{
+  "name": "loom",
+  "version": "1.0.0",
+  "description": "A creative HTTP/1.1 framework woven from raw TCP sockets, using only Node's net module.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "start": "node examples/server.ts",
+    "dev": "node --watch examples/server.ts",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "http",
+    "net",
+    "tcp",
+    "framework",
+    "from-scratch",
+    "sse"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "typescript": "^5.7.0"
+  }
+}

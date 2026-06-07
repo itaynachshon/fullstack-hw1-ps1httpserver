@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Loom &middot; HTTP from Raw TCP</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" href="/logo.png" />
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <img src="/logo.png" alt="Loom logo" width="72" height="72" />
+      <h1>Loom</h1>
+      <p class="tagline">A creative HTTP/1.1 framework woven from raw TCP sockets.</p>
+    </header>
+
+    <section class="card">
+      <h2>Try the API</h2>
+      <p>These buttons call route handlers served by Loom (no <code>http</code> module in sight).</p>
+      <div class="actions">
+        <button data-get="/api/hello">GET /api/hello</button>
+        <button data-get="/api/users">GET /api/users</button>
+        <button data-get="/api/users/1">GET /api/users/:id</button>
+        <button id="create">POST /api/users</button>
+      </div>
+      <pre id="output">Click a button to see the response&hellip;</pre>
+    </section>
+
+    <section class="card">
+      <h2>Live features</h2>
+      <ul>
+        <li>Edit this file and the page <strong>auto-reloads</strong> (Loom Live over SSE).</li>
+        <li>Open the <a href="/_loom" target="_blank">request inspector</a> and watch requests stream in.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
